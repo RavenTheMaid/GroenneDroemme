@@ -1,0 +1,336 @@
+
+* {
+    font-family: "Open Sans", sans-serif;
+    
+    font-weight: 700;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+  
+a:visited {
+    color: darkgray;
+}
+
+a:active {
+    color: purple;
+}
+
+main{
+    max-width: 1000px;
+    margin: auto;
+}
+
+.section1 {
+    padding: 0 1rem ;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Patrick Hand", cursive;
+
+}
+
+h1, h2, h3 {
+    height: 4rem;
+}
+
+h1 {
+    font-size: 3rem;
+    text-shadow: -2px -2px 2px silver;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1,5rem;
+}
+
+h4 {
+    font-size: 1,2rem;
+}
+
+
+h5, h6 {
+    font-size: 1rem;
+}
+
+
+/* Dropdown menu */
+
+
+
+nav ul ul {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    z-index: 1;
+    top: 1.8rem;
+    background-color: lightgreen;
+    width: 10%;
+    visibility: hidden;
+    color: darkgreen;
+    height: auto;
+}
+
+nav ul li:hover ul, nav ul li ul:hover {
+    visibility: visible;
+}
+
+nav ul ul li:hover {
+    background: greenyellow;
+
+}
+
+nav ul ul li {
+    display: flex;
+}
+
+
+nav ul ul a {
+    padding: auto;
+}
+
+.navbar:hover .opacity, .linkText2:hover .opacity {
+    opacity: 50%;
+}
+
+
+
+
+/* Images */
+
+.navImage {
+
+    background-image: url("../img/Forside-hoejbed1.jpg");
+    background-position: 50% 60%;
+
+
+    width: 100%;
+    height: 100px;
+}
+
+.image {
+    text-align: center;
+}
+
+.image:hover {
+    opacity: 70%;
+}
+
+img {
+    border-bottom-right-radius: 5%;
+    border-top-left-radius: 5%;
+}
+
+#imageContainer {
+    display: flex;
+    flex-wrap: wrap;
+   justify-content: space-evenly;
+}
+
+
+
+/* FRONT PAGE */
+
+.frontPageImage {
+    /* height: 1414.2px;
+    width: 1000px; */
+
+    height: 60%; 
+    width: 70%;
+
+}
+
+p {
+    margin: 7px;
+}
+
+h2 {
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+#giveMargin {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+
+
+
+
+/* the other pages */
+
+.vegetables {
+
+    width: 200px;
+    height: 282.84px;
+
+    /* height: 600px;
+    width: 400px; */
+}
+
+.vegetable {
+    width: 400px;
+    height: 565.68px;
+
+    /* width: 300px;
+    height: 550px; */
+}
+
+.vegetableSite {
+    display: flex;
+    justify-content: center;
+}
+
+.wordContainer {
+    display: flex;
+    flex-direction: column;
+    padding-right: 31%;
+}
+
+#stats {
+   line-height: 25px;
+}
+
+
+
+/* colors */
+
+body {
+    color: darkslategray;
+    margin: auto auto;
+    /* background: grey; */
+}
+
+h1 {
+    color: darkgreen;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+footer {
+    background-color: hsl(120, 100%, 20%);
+    height: 30px;
+    color: hsl(110, 80%, 60%);
+}
+
+.plantsDatabase {
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    font-size: 300%;
+    padding-bottom: 4.9rem;
+}
+
+/* link text */
+
+.linkText:visited {
+    color: mediumseagreen;
+    text-decoration: none;
+}
+
+.linkText:link {
+    color: mediumseagreen;
+    text-decoration: none;
+}
+
+nav {
+    background-color: darkgreen;
+    height: 30px;
+    position: sticky;
+    top: 0px;    
+    /* max-width: 80vw; */
+    margin: 0 auto;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    height: 30px;
+}
+
+.linkText2:visited {
+    color: mintcream;
+    text-decoration: none;
+}
+
+.linkText2:link {
+    color: mintcream;
+    text-decoration: none;
+}
+
+.linkText2:hover {
+    opacity: 100%;
+}
+
+
+/* Contact page */
+
+
+
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 100px;
+    
+}
+
+label {
+    padding: 1rem;
+    margin: 5px;
+}
+
+.checkboxLabel {
+    padding-left: 1rem;
+    padding-right: 0;
+
+}
+
+.answer {
+    border: 1px solid black;
+    background-color: hsl(0, 0%, 95%);
+    margin: 5px;
+    padding-left: 0.4rem;
+}
+
+.answer:focus {
+    background-color: white;
+    outline: none;
+}
+
+#plantDateStart, #plantDateEnd {
+    overflow-y: auto;
+}
+
+.numberType {
+    margin-top: 20px;
+}
+
+textarea {
+    resize: none;
+}
+
+#plants {
+    display: none;
+}
+
+#checkbox:checked ~#plants{
+    display: grid;
+}
+
+
+
+/* #checkbox:checked > .plants {
+    visibility: visible; 
+} */
+
+/* landing page */
+

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+        <!-- Patrick hand and open sans style -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Patrick+Hand&display=swap"
+              rel="stylesheet">
+    
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="./css/style.css">
+
+</head>
+<body class="test">
+    
+    <a href="./index.html" > <div class="navImage"> </div> </a>
+
+    <nav>
+        <ul>
+            <li class="navbar" ><span class="opacity"><a class="linkText2"  href="./index.html">Forside</a></span></li>
+
+            <!-- drop down menu -->
+
+            <li class="navbar" ><span class="opacity"><a class="linkText2"  href="#">grøntsager</a></span>
+            
+                <ul>
+                    <li><a class="linkText2" href="./boennebluelake.html">bønne</a></li>
+                    <li><a class="linkText2" href="./aertalderman.html">ært</a></li>
+                </ul>
+
+            </li>
+
+            <li class="navbar" ><span class="opacity" ><a class="linkText2" href="#">krødderurter</a></span>
+                <ul>
+                    <li><a class="linkText2" href="./basilikum.html">basilikum</a></li>
+                </ul>
+
+            </li>
+
+
+            <li class="navbar"><span class="opacity"><a  class="linkText2" href="./contact.html">Kontakt os</a></span></li>
+           
+        </ul>
+    </nav>
+
+<main>
+    <section class="section1 formSection">
+        <article class="formArticle">
+
+            <h2>Kontakt os</h2>
+
+            
+
+            <form  action="./landingPage.html" action="GET">
+
+                <!-- personal info -->
+    
+                <label for="name">Navn</label>
+                <input class="answer" type="text" name="name" id="name" required >
+
+                <label for="email"> Email</label>
+                <input class="answer" type="email" name="email" id="email" required>
+
+                <label for="message">Message</label>
+                <textarea class="answer" name="message" placeholder="Please write your message here..." 
+                          id="message" cols="10" rows="5"></textarea>
+            
+                
+            
+                <!-- plants -->
+                
+           
+
+            </form>
+
+                <label class="checkboxLabel" for="checkbox">Ny plante til databasen</label> 
+                <input class="answer" type="checkbox" name="checkbox" id="checkbox" > 
+            
+                
+            <form id="plants" action="./landingPage.html" action="GET">
+
+                
+
+                <label for="plantName">Plantens danske navn</label>
+                <input class="answer" type="text" name="plantName" id="plantName" >
+
+                <label for="plantVariant">Plantens variant</label>
+                <input class="answer" type="text" name="plantVariant" id="plantVariant"  >
+
+                <label for="plantBotanicName">Plantens botaniske navn</label>
+                <input class="answer" type="text" name="plantBotanckName" id="plantBotanicName"  >
+
+                <label for="plantType">Plantens type</label>
+                <input class="answer" type="text" name="plantType" id="plantType"  >
+                
+                <label for="plantHeight">Plantens Højde</label>
+                <span class="numberType"><input class="answer" type="number" name="plantHeight" min="0" id="plantHeight">cm</span>
+
+                <label for="plantDistance">Plantens rækkeafstand</label>
+                <span class="numberType"><input class="answer" type="number" name="plantDistance" min="0" id="plantDistance">cm</span>
+
+                <label for="plantSeaDepth">Plantens sådybde</label>
+                <span class="numberType"><input class="answer" type="number" name="plantSeaDepth" min="0" id="plantSeaDepth">cm</span>
+
+
+
+
+                <label for="light">Plantens lysforhold</label>
+                <select class="answer" name="light" id="light">
+                    <option value="hidden" selected hidden></option>
+                    <option value="light">Ingenting</option>
+                    <option value="enough">Lige nok</option>
+                    <option value="alot">Rigtigt meget</option>
+                    <option value="allOfIt">Det hele</option>
+                </select>
+
+
+                <label for="plantDateStart">Planten forspires i</label>
+                <select class="answer" name="plantDateStart" id="plantDateStart" size="12" multiple>
+                    <option value="hidden" selected hidden></option>
+                    <option value="Januar">Januar</option>
+                    <option value="Februar">Februar</option>
+                    <option value="Marts">Marts</option>
+                    <option value="April">April</option>
+                    <option value="Maj">Maj</option>
+                    <option value="Juni">Juni</option>
+                    <option value="Juli">Juli</option>
+                    <option value="August">August</option>
+                    <option value="September">September</option>
+                    <option value="Oktober">Oktober</option>
+                    <option value="November">November</option>
+                    <option value="December">December</option>
+                </select>
+
+
+                <label for="plantDateEnd">Planted udplantes i</label>
+                <select class="answer" name="plantDateEnd" id="plantDateEnd" size="12" multiple>
+                    <option value="hidden" selected hidden></option>
+                    <option value="Januar">Januar</option>
+                    <option value="Februar">Februar</option>
+                    <option value="Marts">Marts</option>
+                    <option value="April">April</option>
+                    <option value="Maj">Maj</option>
+                    <option value="Juni">Juni</option>
+                    <option value="Juli">Juli</option>
+                    <option value="August">August</option>
+                    <option value="September">September</option>
+                    <option value="Oktober">Oktober</option>
+                    <option value="November">November</option>
+                    <option value="December">December</option>
+                </select>   
+
+            
+                <label for="plantSprout">Planten spirer efter ca:</label>
+                <span class="numberType"><input class="answer" type="number" name="plantSproud" id="plantSproud">dage</span>
+
+                <label for="plantHarvest">planten er klar til høst efter ca:</label>
+                <span class="numberType"><input class="answer" type="number" name="plantHarvest" id="plantHarvest">dage</span>
+            
+            
+            
+                <label for="plantDescription">Message</label>
+                <textarea class="answer" name="plantDescription" placeholder="Udfyld her..." 
+                          id="text" cols="10" rows="5" ></textarea>
+            
+                <input type="submit" value="indsænd">
+            
+            
+            
+            </form>
+
+
+
+
+
+
+
+
+
+
+        </article>
+    </section>
+</main>
+
+
+
+</body>
+</html>
